@@ -12,8 +12,8 @@
   "devDependencies": {
     "d3-scale": "4.0.2",
     "@sveltejs/vite-plugin-svelte": "^6.2.0",
-    "svelte": "^5.39.5",
-    "svelteplot": "0.5.0",
+    "svelte": "^5.53.0",
+    "svelteplot": "0.10.3",
     "vite": "^7.1.7"
   },
   "dependencies": {
